@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "shadcn": {
+      "command": "/home/wmsaude/.asdf/shims/npx",
+      "args": ["shadcn@latest", "mcp"]
+    }
+  }
+}
